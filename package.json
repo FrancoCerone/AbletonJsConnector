@@ -1,0 +1,24 @@
+{
+  "name": "ableton-song-time-server",
+  "version": "1.0.0",
+  "description": "Server Node.js per monitorare il tempo della canzone di Ableton Live tramite WebSocket",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ableton-js": "^2.9.1",
+    "ws": "^8.14.2"
+  },
+  "keywords": [
+    "ableton",
+    "live",
+    "websocket",
+    "nodejs",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT"
+}
